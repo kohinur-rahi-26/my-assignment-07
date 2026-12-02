@@ -54,7 +54,7 @@ export default function ProductCard({
               </p>
 
               <p className="mt-1 text-lg font-bold text-gray-900">
-                ৳{product.today.toLocaleString("bn-BD")}
+                {product.today.toLocaleString("bn-BD")}
                 <span className="text-xs font-normal text-gray-600">
                   টাকা
                 </span>
