@@ -14,7 +14,7 @@ const PRICE_LIST = [
 
 export default function Marque() {
   return (
-    <div className="border-t border-gray-100 bg-gray-50 py-2">
+    <div className="  border-t border-gray-100 bg-gray-50 py-2">
       <Marquee
         pauseOnHover={true}
         speed={45}

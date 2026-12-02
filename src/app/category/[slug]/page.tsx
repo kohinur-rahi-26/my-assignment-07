@@ -1,6 +1,6 @@
 import CategoryProductsc from '@/componetes/CategoryProductsc';
 import { ICategory, IProducts } from '@/TYPES/type';
-import React from 'react';
+
 
 const CategoryDetailsPage = async({params,}: {params:Promise<{slug:string}>}) => {
     const{slug}= await params;

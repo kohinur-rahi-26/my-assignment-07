@@ -53,7 +53,7 @@ if (!product) notFound();
     <main className="min-h-screen bg-[#f1f6f2] px-4 py-8">
       <div className="mx-auto max-w-6xl">
 
-        {/* Breadcrumb */}
+     
         <nav className="mb-6 flex flex-wrap items-center gap-2 text-xs text-gray-500">
           <Link href="/" className="hover:text-green-700">
             হোম
