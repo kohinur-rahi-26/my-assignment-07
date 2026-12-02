@@ -1,18 +1,5 @@
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 "use client";
 
 import { IProducts } from "@/TYPES/type";
@@ -21,8 +8,7 @@ import ProductCard from "./ProductCard";
 import { TrendingDown } from "lucide-react";
 
 const PriceDecreaseSection = () => {
-  const [topIncreasedProducts, setTopIncreasedProducts] =
-    useState<IProducts[]>([]);
+ 
 
   const [topDecreasedProducts, setTopDecreasedProducts] =
     useState<IProducts[]>([]);
@@ -42,7 +28,6 @@ const PriceDecreaseSection = () => {
 
         
 
-        // Top Decreased Products
         const decreased = data
           .filter((item) => item.change.dir === "down")
           .sort((a, b) => a.change.pct - b.change.pct)
@@ -75,7 +60,7 @@ const PriceDecreaseSection = () => {
 
  
 
-      {/* Price Decreased */}
+   
       <div className="mx-auto max-w-6xl">
 
         <div className="mb-5 flex items-center gap-2">

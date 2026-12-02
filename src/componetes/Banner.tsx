@@ -18,7 +18,7 @@ export default function Banner() {
     <Card className="w-full overflow-hidden rounded-2xl border border-gray-200 bg-[#f8fbf8] shadow-none">
       <div className="flex min-h-[283px] items-center justify-between gap-4 px-5 py-5 sm:px-8 md:px-10">
 
-        {/* Left Content */}
+      
         <div className="max-w-3xl space-y-2">
              <span className="text-[10px] text-green-500">
       {formateDate}

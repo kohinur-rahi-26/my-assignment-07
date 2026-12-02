@@ -11,8 +11,6 @@ const PriceIncreaseSection = () => {
   const [topIncreasedProducts, setTopIncreasedProducts] =
     useState<IProducts[]>([]);
 
-  const [topDecreasedProducts, setTopDecreasedProducts] =
-    useState<IProducts[]>([]);
 
   const [loading, setLoading] = useState(true);
 
@@ -27,7 +25,7 @@ const PriceIncreaseSection = () => {
 
         const data: IProducts[] = await res.json();
 
-        // Top Increased Products
+      
         const increased = data
           .filter((item) => item.change.dir === "up")
           .sort((a, b) => b.change.pct - a.change.pct)
@@ -58,7 +56,7 @@ const PriceIncreaseSection = () => {
   return (
     <section className="space-y-10 bg-[#f3f8f4] px-4 py-8 md:px-8">
 
-      {/* Price Increased */}
+   
       <div className="mx-auto max-w-6xl">
 
         <div className="mb-5 flex items-center gap-2">

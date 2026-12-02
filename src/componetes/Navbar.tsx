@@ -49,7 +49,7 @@ useEffect(() => {
 
 
  
-  // Navigation Links
+
   const nav = (
   <>
     {categories.map((item) => {
@@ -74,7 +74,7 @@ useEffect(() => {
     })}
   </>
 );
-  // Authentication Links
+  
   const authLinks = (
     <>
       <Link
@@ -101,13 +101,13 @@ useEffect(() => {
   return (
     <nav className="sticky top-0 z-40 w-full border-b border-gray-200 bg-white">
 
-      {/* First Row - Logo & Authentication */}
+     
       <header className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-8">
 
-        {/* Logo */}
+       
         <div className="flex items-center gap-3">
 
-          {/* Mobile Menu Button */}
+         
           <button
             className="md:hidden"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -164,7 +164,7 @@ useEffect(() => {
         </div>
         
 
-        {/* Right Side Authentication */}
+       
     
 
         <div className="hidden items-center gap-4 sm:flex">
@@ -175,7 +175,7 @@ useEffect(() => {
 
     <div className="relative">
 
-      {/* Profile Button */}
+     
       <button
         onClick={() => setIsProfileOpen(!isProfileOpen)}
         className="flex items-center gap-2 rounded-lg px-3 py-2 hover:bg-gray-100"
@@ -201,7 +201,7 @@ useEffect(() => {
         </span>
       </button>
 
-      {/* Dropdown Menu */}
+  
       {isProfileOpen && (
         <div className="absolute right-0 top-12 z-50 w-48 rounded-xl border border-gray-200 bg-white p-2 shadow-lg">
 
@@ -241,7 +241,7 @@ useEffect(() => {
       </header>
 
     
-{/* Second Row - Category Navigation */}
+
 <div className="hidden border-t border-gray-100 md:block">
   <div className="mx-auto max-w-7xl px-4 md:px-8">
     <ul className="flex min-h-10 flex-wrap items-center justify-center gap-2">
@@ -250,7 +250,6 @@ useEffect(() => {
   </div>
 </div>
 
-      {/* Mobile Menu */}
       {isMenuOpen && (
         <div className="border-t border-gray-200 bg-white md:hidden">
 

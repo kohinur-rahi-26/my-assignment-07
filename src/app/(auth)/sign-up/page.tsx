@@ -38,7 +38,7 @@ export default function SignUpPage() {
       password: data.password as string,
       name: data.name as string,
     });
-    // console.log(resData,error)
+  
     if(resData?.user.name){
         toast.success("Account Create Successfully,Login to continue ")
         router.push("/sign-in")
@@ -64,7 +64,7 @@ const handleGithubSignIn = async () => {
 
       <div className="w-full max-w-md">
 
-        {/* Heading */}
+        
         <div className="text-center mb-5">
           <h1 className="text-2xl font-bold text-gray-900">
             অ্যাকাউন্ট তৈরি করুন
@@ -75,7 +75,7 @@ const handleGithubSignIn = async () => {
           </p>
         </div>
 
-        {/* Signup Card */}
+        
         <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
 
           <Form
@@ -83,7 +83,7 @@ const handleGithubSignIn = async () => {
             onSubmit={onSubmit}
           >
 
-            {/* Name */}
+           
             <TextField
               isRequired
               name="name"
@@ -93,7 +93,7 @@ const handleGithubSignIn = async () => {
               <FieldError />
             </TextField>
 
-            {/* Email */}
+          
             <TextField
               isRequired
               name="email"
@@ -113,7 +113,6 @@ const handleGithubSignIn = async () => {
               <FieldError />
             </TextField>
 
-            {/* Password */}
             <TextField
               isRequired
               name="password"
@@ -133,7 +132,7 @@ const handleGithubSignIn = async () => {
               <FieldError />
             </TextField>
 
-            {/* Confirm Password */}
+       
             <TextField
               isRequired
               name="confirmPassword"
@@ -150,7 +149,6 @@ const handleGithubSignIn = async () => {
               </p>
             )}
 
-            {/* Signup Button */}
             <Button
               type="submit"
               className="w-full bg-green-700 text-white hover:bg-green-800"
@@ -160,14 +158,13 @@ const handleGithubSignIn = async () => {
 
           </Form>
 
-          {/* Divider */}
           <div className="flex items-center gap-3 my-4">
             <div className="h-px bg-gray-200 flex-1" />
             <span className="text-xs text-gray-500">অথবা</span>
             <div className="h-px bg-gray-200 flex-1" />
           </div>
 
-          {/* Social Signup */}
+       
           <div className="grid grid-cols-2 gap-2">
 
             <Button
@@ -190,7 +187,7 @@ const handleGithubSignIn = async () => {
 
           </div>
 
-          {/* Sign In Link */}
+         
           <p className="text-center text-sm text-gray-600 mt-5">
             আগে থেকেই অ্যাকাউন্ট আছে?{" "}
             <Link

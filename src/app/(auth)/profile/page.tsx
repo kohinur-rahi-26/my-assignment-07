@@ -11,26 +11,25 @@ import { useRouter } from "next/navigation";
 export default function ProfilePage() {
   const router = useRouter();
 
-  // Better Auth Session
+  
   const { data: session, isPending } = useSession();
 
   const user = session?.user;
 
-  // States
+ 
   const [name, setName] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [isSigningOut, setIsSigningOut] = useState(false);
   const [message, setMessage] = useState("");
   const [isError, setIsError] = useState(false);
 
-  // Set User Name
+ 
   useEffect(() => {
     if (user) {
       setName(user.name || "");
     }
   }, [user]);
 
-  // Update Profile
  const handleUpdate = async (e: any) => {
     e.preventDefault();
     setMessage("false");

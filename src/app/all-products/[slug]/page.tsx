@@ -7,7 +7,7 @@ import {
   TrendingUp,
   TrendingDown,
 } from "lucide-react";
-// import { notFound } from "next/navigation";
+
 import { notFound } from "next/navigation";
 import { IProducts } from "@/TYPES/type";
 
@@ -75,7 +75,7 @@ if (!product) notFound();
 </span>
         </nav>
 
-        {/* Product Header */}
+       
        <section className="mb-5 flex flex-col justify-between gap-5 rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:flex-row sm:items-center">
 
           <div className="flex items-center gap-4">
@@ -106,7 +106,7 @@ if (!product) notFound();
             </div>
           </div>
 
-          {/* Current Price */}
+      
           <div className="min-w-36 rounded-xl bg-[#f3f7f4] p-4 text-center">
             <p className="text-xs text-gray-500">
               বর্তমান বাজার দর
@@ -138,7 +138,7 @@ if (!product) notFound();
           </div>
         </section>
 
-        {/* Price Summary */}
+       
         <section className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
 
           <h2 className="mb-4 text-base font-bold text-gray-800">
@@ -147,7 +147,6 @@ if (!product) notFound();
 
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
 
-            {/* Minimum Price */}
             <div className="rounded-xl border border-gray-200 bg-white p-4">
               <p className="text-xs text-gray-500">
                 সর্বনিম্ন দাম
@@ -162,7 +161,7 @@ if (!product) notFound();
               </p>
             </div>
 
-            {/* Maximum Price */}
+            
             <div className="rounded-xl border border-gray-200 bg-white p-4">
               <p className="text-xs text-gray-500">
                সর্বাধিক দাম
@@ -177,7 +176,7 @@ if (!product) notFound();
               </p>
             </div>
 
-            {/* Average Price */}
+          
             <div className="rounded-xl border border-gray-200 bg-white p-4">
               <p className="text-xs text-gray-500">
                 গড় দাম
@@ -198,7 +197,6 @@ if (!product) notFound();
 
           </div>
 
-          {/* Market Table */}
           <div className="mt-6">
 
             <h2 className="mb-4 text-base font-bold text-gray-800">

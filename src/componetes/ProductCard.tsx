@@ -29,7 +29,7 @@ export default function ProductCard({
       <Card className="rounded-xl border border-[#e7eee8] bg-white shadow-none transition-all duration-200 hover:-translate-y-1 hover:shadow-md">
         <Card.Content className="p-4">
 
-          {/* Product Information */}
+          
           <div className="flex items-center gap-3">
             <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#f3f7f2] text-2xl">
               {product.image}
@@ -46,7 +46,7 @@ export default function ProductCard({
             </div>
           </div>
 
-          {/* Price Information */}
+        
           <div className="mt-5 flex items-end justify-between">
             <div>
               <p className="text-xs text-gray-500">
@@ -61,7 +61,7 @@ export default function ProductCard({
               </p>
             </div>
 
-            {/* Price Change */}
+        
             <Chip
               size="sm"
               variant="soft"

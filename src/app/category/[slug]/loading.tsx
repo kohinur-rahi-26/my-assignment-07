@@ -4,7 +4,7 @@ const loading= () => {
     <div className="min-h-screen animate-pulse bg-[#f1f6f2] px-4 py-6">
       <div className="mx-auto max-w-6xl space-y-5">
 
-        {/* Category Header Skeleton */}
+    
         <div className="flex items-center gap-3 rounded-xl border border-[#e1ebe3] bg-white px-4 py-3">
           <div className="h-10 w-10 rounded-full bg-gray-200" />
 
@@ -14,7 +14,7 @@ const loading= () => {
           </div>
         </div>
 
-        {/* Product Cards Skeleton */}
+      
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {Array.from({ length: 6 }).map((_, index) => (
             <div

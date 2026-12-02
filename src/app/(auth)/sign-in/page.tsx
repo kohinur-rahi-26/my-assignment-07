@@ -56,7 +56,7 @@ export default function SigInPage() {
 
       <div className="w-full max-w-md">
 
-        {/* Heading */}
+      
         <div className="text-center mb-5">
           <h1 className="text-2xl font-bold text-gray-900">
            সাইন ইন
@@ -64,7 +64,6 @@ export default function SigInPage() {
 
         </div>
 
-        {/* Signin Card */}
         <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
 
           <Form
@@ -72,7 +71,7 @@ export default function SigInPage() {
             onSubmit={onSubmit}
           >
            
-            {/* Email */}
+     
             <TextField
               isRequired
               name="email"
@@ -92,7 +91,7 @@ export default function SigInPage() {
               <FieldError />
             </TextField>
 
-            {/* Password */}
+         
             <TextField
               isRequired
               name="password"
@@ -120,7 +119,7 @@ export default function SigInPage() {
               </p>
             )}
 
-            {/* Signin Button */}
+         
             <Button
               type="submit"
 
@@ -131,14 +130,13 @@ export default function SigInPage() {
 
           </Form>
 
-          {/* Divider */}
+     
           <div className="flex items-center gap-3 my-4">
             <div className="h-px bg-gray-200 flex-1" />
             <span className="text-xs text-gray-500">অথবা</span>
             <div className="h-px bg-gray-200 flex-1" />
           </div>
 
-          {/* Social Signin */}
           <div className="grid grid-cols-2 gap-2">
 
             <Button
@@ -161,7 +159,7 @@ export default function SigInPage() {
 
           </div>
 
-          {/* Sign In Link */}
+          
           <p className="text-center text-sm text-gray-600 mt-5">
             অ্যাকাউন্ট নেই? {" "}
             <Link
